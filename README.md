@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Niraj Kafle</h1>
-<h3 align="center">Full Stack AI Software Engineer — Kathmandu, Nepal · open to remote</h3>
+<h3 align="center">Full Stack AI Software Engineer - Kathmandu, Nepal · open to remote</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=kafle1&label=Profile%20views&color=db0606&style=flat" alt="kafle1" /> </p>
 </br>
@@ -12,7 +12,7 @@
 </p>
 </br>
 
-- 🔭 I build AI products end to end — computer vision and LLM workflows, plus the web and mobile apps around them
+- 🔭 I build AI products end to end - computer vision and LLM workflows, plus the web and mobile apps around them
 
 - 🌱 I’m currently learning **DevOps**
 
@@ -26,10 +26,10 @@
 
 <h3 align="left">Featured projects:</h3>
 
-- **[relay](https://github.com/kafle1/relay)** — adaptive traffic-signal control from a single camera: a YOLO detector counts vehicles per approach and retimes the lights, with a live 3-D junction demo. *Python · FastAPI · Three.js*
-- **[pocket-drs](https://github.com/kafle1/pocket-drs)** — phone-based cricket LBW review: monocular 3-D ball reconstruction from one hand-held clip, an ICC Rule 36 verdict, and a broadcast-style overlay. *Flutter · FastAPI · OpenCV*
-- **[the-coolest-hr](https://github.com/kafle1/the-coolest-hr)** — AI-assisted hiring pipeline: resume screening, conflict-safe interview scheduling, offer signing, and Slack onboarding. *Next.js · Prisma · PostgreSQL*
-- **[spendrix](https://github.com/kafle1/spendrix)** — smart money management app for tracking spending and budgets. *Flutter*
+- **[relay](https://github.com/kafle1/relay)** - adaptive traffic-signal control from a single camera: a YOLO detector counts vehicles per approach and retimes the lights, with a live 3-D junction demo. *Python · FastAPI · Three.js*
+- **[pocket-drs](https://github.com/kafle1/pocket-drs)** - phone-based cricket LBW review: monocular 3-D ball reconstruction from one hand-held clip, an ICC Rule 36 verdict, and a broadcast-style overlay. *Flutter · FastAPI · OpenCV*
+- **[the-coolest-hr](https://github.com/kafle1/the-coolest-hr)** - AI-assisted hiring pipeline: resume screening, conflict-safe interview scheduling, offer signing, and Slack onboarding. *Next.js · Prisma · PostgreSQL*
+- **[spendrix](https://github.com/kafle1/spendrix)** - smart money management app for tracking spending and budgets. *Flutter*
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
