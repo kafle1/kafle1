@@ -1,39 +1,24 @@
-<h1 align="center">Hi 👋, I'm Niraj Kafle</h1>
-<h3 align="center">Full Stack AI Software Engineer - Kathmandu, Nepal · open to remote</h3>
+## Niraj Kafle
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=kafle1&label=Profile%20views&color=db0606&style=flat" alt="kafle1" /> </p>
-</br>
-<p align="center">
-<a href="#">
-    <img src="https://skillicons.dev/icons?i=py,fastapi,pytorch,opencv,ts,nodejs,express,nestjs,graphql,prisma" />
-    <img src="https://skillicons.dev/icons?i=react,nextjs,svelte,tailwind,threejs,dart,flutter,appwrite,firebase,androidstudio" />
-    <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis,docker,kubernetes,aws,azure,gcp,nginx,cloudflare,linux,bash,git,vscode,postman" />
-</a>
-</p>
-</br>
+I'm a full stack engineer in Kathmandu, Nepal. I've spent five years building and running production services, mostly on the backend, and the last two shipping LLM features to real customers.
 
-- 🔭 I build AI products end to end - computer vision and LLM workflows, plus the web and mobile apps around them
+Day to day I work on a NestJS backend over PostgreSQL and the Kubernetes setup on GCP it runs on. On the AI side that means retrieval on pgvector and Pinecone, voice agents on live customer calls, falling back to another model when a provider slows down, and the evals that decide whether an answer is good enough to show.
 
-- 🌱 I’m currently learning **DevOps**
+### Things I've built
 
-- 📝 I regularly write articles on [The Info Docx](https://theinfodocx.blogspot.com/)
+- [R.E.L.A.Y.](https://github.com/kafle1/relay): traffic lights that react to the queue. One camera and a YOLO model count vehicles per approach, and a max-pressure controller retimes the signals, with ambulance preemption and multi-junction corridors.
+- [Pocket DRS](https://github.com/kafle1/pocket-drs): cricket LBW review from a single phone on a tripod. It rebuilds the ball's flight in 3D and returns a Law 36 verdict, or no call when the fit can't support one.
+- [Spendrix](https://github.com/kafle1/spendrix): a money diary that stays on your device. It works offline, speaks Nepali and runs its AI helper on the phone itself. One Flutter codebase on Android, iPhone, Mac, Windows, Linux and the web.
+- [NepDiar](https://github.com/kafle1/nepdiar): a benchmark of five open-source speaker diarization systems on Nepali speech, with a simulated Nepali set and an English twin to see whether the language or the recording is the problem.
+- [The Coolest HR](https://github.com/kafle1/the-coolest-hr): a hiring pipeline on Next.js and Postgres. LLM resume screening, interview scheduling that can't double-book, offer signing and Slack onboarding.
+- [autopilot](https://github.com/kafle1/autopilot): describe a recurring job in plain English and a coding agent on your machine builds it. It keeps running in the background after restarts and moves to your next AI plan when one hits its limit.
 
-- 💬 Ask me about **applied AI, web and application development**
+I also published a paper on speaker diarization in Information Management and Computer Science (Feb 2025).
 
-- 📫 How to reach me **kafleniraj@gmail.com**
+### What I ship with
 
-- ⚡ Fun fact **Am good at getting things done ;)**
+TypeScript and Python. NestJS, FastAPI, Next.js, SvelteKit and Flutter. PostgreSQL, pgvector and Redis. Docker, Kubernetes on GCP, Cloudflare and GitHub Actions.
 
-<h3 align="left">Featured projects:</h3>
+### Reach me
 
-- **[relay](https://github.com/kafle1/relay)** - adaptive traffic-signal control from a single camera: a YOLO detector counts vehicles per approach and retimes the lights, with a live 3-D junction demo. *Python · FastAPI · Three.js*
-- **[pocket-drs](https://github.com/kafle1/pocket-drs)** - phone-based cricket LBW review: monocular 3-D ball reconstruction from one hand-held clip, an ICC Rule 36 verdict, and a broadcast-style overlay. *Flutter · FastAPI · OpenCV*
-- **[the-coolest-hr](https://github.com/kafle1/the-coolest-hr)** - AI-assisted hiring pipeline: resume screening, conflict-safe interview scheduling, offer signing, and Slack onboarding. *Next.js · Prisma · PostgreSQL*
-- **[spendrix](https://github.com/kafle1/spendrix)** - smart money management app for tracking spending and budgets. *Flutter*
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/buckwheat8848" target="blank"><img src="https://skillicons.dev/icons?i=twitter" /></a>
-<a href="https://linkedin.com/in/nirajkafle8848" target="blank"><img src="https://skillicons.dev/icons?i=linkedin" /></a>
-<a href="https://discord.com/users/524904555117412352" target="blank"><img src="https://skillicons.dev/icons?i=discord" /></a>
-</p>
+[kafleniraj@gmail.com](mailto:kafleniraj@gmail.com) · [LinkedIn](https://www.linkedin.com/in/buckwheat8848/) · [X @buckwheat8848](https://x.com/buckwheat8848)
