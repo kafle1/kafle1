@@ -2,7 +2,7 @@
 
 I'm a full stack engineer in Kathmandu, Nepal. I've spent five years building and running production services, mostly on the backend, and the last two shipping LLM features to real customers.
 
-For almost three years I built AI products for FunCove, a US company: a desktop app that runs a team of AI agents on your own computer, a site that turns a prompt into a working web app, and phone agents that answer real customer calls. I designed the NestJS, FastAPI and PostgreSQL backends behind them and ran it all on Kubernetes on GCP.
+I spent almost three years at FunCove, a US company, and the last two went into AI products: a desktop app that runs a team of AI agents on your own computer, a site that turns a prompt into a working web app, and phone agents that answer real customer calls. I designed the NestJS, FastAPI and PostgreSQL backends behind them and ran it all on Kubernetes on GCP.
 
 That contract ended in December 2026. I'm open to new work, full-time, contract or a single project.
 
